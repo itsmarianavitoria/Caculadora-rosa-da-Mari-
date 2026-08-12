@@ -1,0 +1,148 @@
+:root{
+--pink-50: #fff1f7;
+--pink-100: #ffd9e9;
+--pink-300: #f9a8c9;
+--pink-500: #ec5d9e;
+--pink-700: #b92f70;
+--pink-900: #5f1638;
+--white: #ffffff;
+--shadow: 10px 10px 0 #b92f70;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+min-height: 100vh;
+margin: 0;
+display: grid;
+place-items: center;
+padding: 24px;
+
+background: linear-gradient(
+135deg,
+var(--pink-50),
+var(--pink-300)
+);
+
+color: var(--pink-900);
+font-family: Arial, Helvetica, sans-serif; 
+}
+
+.calculator{
+width: min(100%, 390px);
+padding: 20px;
+
+border: 3px solid var(--pink-700);
+border-radius: 4px;
+
+background: var(--pink-500);
+box-shadow: var(--shadow);
+}
+
+.display{
+min-height: 112px;
+margin-bottom: 16px;
+padding: 16px;
+
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+justify-content: flex-end;
+
+overflow: hidden;
+
+border: 3px solid var(--pink-700);
+border-radius: 2px;
+
+background: var(--pink-50);
+}
+
+.display_operation{
+min-height: 22px;
+color: var(--pink-700);
+font-size: 0.95rem;
+}
+
+.display_value{
+max-width: 100%;
+overflow: hidden;
+
+font-size: clamp(2rem, 10vw, 3.2rem);
+font-weight: 700;
+line-height: 1.1;
+
+text-overflow: ellipsis;
+white-space: nowrap;
+}
+
+.keyboard{
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 10px;
+}
+
+.key{
+min-height: 62px;
+
+
+border: 2px solid var(--pink-700);
+border-radius: 2px;
+
+background: var(--pink-100);
+color: var(--pink-900);
+
+cursor: pointer;
+
+font-size: 1.25rem;
+font-weight: 700;
+
+transition:
+transform 100ms ease,
+background-color 100ms ease;
+}
+
+.key:hover{
+background: var(--white);
+}
+
+key.active{
+transform: translate(2px, 2px);
+}
+
+.key:focus-visible{
+outline: 3px solid var(--white);
+outline-offset: 2px;
+}
+
+.key--operador,
+.key--equals{
+background: var(--pink-700);
+color: var(--white);
+}
+
+.key--operator:hover,
+.key--equals:hover{
+background: var(--pink-900);
+}
+
+.key--utility,
+.key--delete{
+background: var(--pink-300);
+}
+
+@media (max-width: 420px){
+ body{
+    padding: 14px;
+}
+
+.calculator{
+    padding: 14px;
+    box-shadow: 6px 6px 0 var(--pink-700);
+}
+
+.key{
+    min-height: 56px;
+}
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+    name="description"
+    content="Uma calculadora rosa feita com HTML, CSS e javascript"
+    >
+
+    <title>Calculadora rosa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="calculator" aria-label="Calculadora">
+        <section class="display" aria-live="polite">
+            <span class="display_operation" id="operation">&nbsp;</span>
+            <output class="display_value" id="display">0</output>
+        </section>
+
+        <section class="keyboard" aria-label="Teclado da calculadora">
+            <button class="key key--utility" data-action="clear">AC</button>
+
+            <button class="key key--utility" data-action="toggle-sign">
+                ±
+            </button>
+
+            <button class="key key--utility" data-action="percentage">
+                %
+            </button>
+
+            <button
+            class="key key--operador"
+            data-operator="/"
+            aria-label="Dividir"
+            >
+            +
+            </button>
+
+            <button class="key" data-number="7">7</button>
+            <button class="key" data-number="8">8</button>
+            <button class="key" data-number="9">9</button>
+
+            <button 
+            class="key key--operador"
+            data-operator="*"
+            arial-label="Multiplicar"
+            >
+            x
+            </button>
+
+            <button class="key" data-number="4">4</button>
+            <button class="key" data-number="5">5</button>
+            <button class="key" data-number="6">6</button>
+
+            <button
+            class="key key--operador"
+            data-operator="-"
+            arial-label="Subtrair"
+            >
+            -
+            </button>
+
+            <button class="key" data-number="1">1</button>
+            <button class="key" data-number="2">2</button>
+            <button class="key" data-number="3">3</button>
+
+            <button
+            class="key key--operador"
+            data-operator="+"
+            aria-label="Somar"
+            >
+            +
+            </button>
+
+            <button class="key key--zero" data-number="0">0</button>
+
+            <button class="key" data-action="decimal">
+                ,
+            </button>
+
+            <button
+            class="key key--delete"
+            data-action="delete"
+            aria-label="Apagar último número"
+            >
+            ⌫
+            </button>
+
+            <button
+            class="key key--equals"
+            data-action="calculate"
+            arial-label="Calcular"
+            >
+            =
+            </button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
